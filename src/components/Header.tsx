@@ -166,7 +166,7 @@ const Header = () => {
               <Link to="/faqs" className="block text-gray-700 hover:text-helb-green-600 font-medium">FAQS</Link>
               <Link to="/contact" className="block text-gray-700 hover:text-helb-green-600 font-medium">CONTACT US</Link>
               <button
-              onClick={() => window.location.href = 'https://members.helbsacco.co.ke/site/login'}
+              onClick={() => window.location.href = 'https://helbsaccoportal.co.ke/site/login'}
               className="block w-full bg-helb-green-600 hover:bg-helb-green-700 text-white py-2 px-4 rounded"
               >
                 Member Login
