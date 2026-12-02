@@ -20,7 +20,7 @@ const Login = () => {
       alert('Please enter a valid ID number');
       return;
     }
-    window.location.href = 'https://members.helbsacco.co.ke/site/login';
+    window.location.href = 'https://helbsaccoportal.co.ke/site/login';
   };
 
   const validateForm = () => {

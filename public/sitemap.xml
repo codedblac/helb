@@ -73,7 +73,7 @@
 
   <!-- Member Login (Subdomain) -->
   <url>
-    <loc>https://members.helbsacco.co.ke/site/login</loc>
+    <loc>https://helbsaccoportal.co.ke/site/login</loc>
     <priority>0.50</priority>
     <changefreq>monthly</changefreq>
   </url>

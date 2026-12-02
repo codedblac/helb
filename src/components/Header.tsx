@@ -116,11 +116,17 @@ const Header = () => {
               <Link to="/faqs" className="text-gray-700 hover:text-helb-green-600 font-medium transition-colors">FAQS</Link>
               <Link to="/contact" className="text-gray-700 hover:text-helb-green-600 font-medium transition-colors">CONTACT US</Link>
               {/* Login Button (Desktop) */}
-              <a href="https://members.helbsacco.co.ke/site/login">
-              <Button className="bg-helb-green-600 hover:bg-helb-green-700 text-white">
-              Member Login
-              </Button>
-              </a>
+              <Button
+  onClick={() =>
+    window.open(
+      "https://helbsaccoportal.co.ke/site/login",
+      "_self"
+    )
+  }
+  className="bg-helb-green-600 hover:bg-helb-green-700 text-white"
+>
+  Member Login
+</Button>
 
             </nav>
 
