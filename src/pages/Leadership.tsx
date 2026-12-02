@@ -5,7 +5,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Card, CardContent } from "@/components/ui/card";
 
-const placeholderImage = "https://via.placeholder.com/400x300?text=No+Image";
+const placeholderImage =
+  "https://via.placeholder.com/400x300?text=No+Image";
 
 interface Member {
   name: string;
@@ -54,7 +55,9 @@ const MemberDetailModal = ({
               {member.name}
             </h2>
 
-            <p className="text-gray-600 mb-4">{member.position}</p>
+            <p className="text-gray-600 mb-4">
+              {member.position}
+            </p>
 
             <p className="text-sm text-gray-700 whitespace-pre-line">
               {member.bio}
@@ -70,7 +73,8 @@ const MemberDetailModal = ({
 // Main Component
 // -----------------------
 const Leadership = () => {
-  const [selectedMember, setSelectedMember] = useState<Member | null>(null);
+  const [selectedMember, setSelectedMember] =
+    useState<Member | null>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -99,7 +103,7 @@ const Leadership = () => {
       name: "Josiah Muema Nzuki",
       position: "Board Chairman – HELB SACCO",
       image: "staffpics/Josiah.jpg",
-      bio: `Josiah holds a master’s degree in leadership (MAL) from Pan Africa Christian University (PACU), a post graduate diploma in corporate governance from KCA University and a Bachelor of Commerce degree (Accounting) from University of Nairobi (UON)
+      bio: `Josiah holds a master’s degree in leadership (MAL) from Pan Africa Christian University (PACU), a post graduate diploma in corporate governance from KCA University and a Bachelor of Commerce degree (Accounting) from University of Nairobi (UON).
 Currently retired he has experience and practical skills in Public financial management, audit, corporate leadership and governance, and risk management, having worked in the public sector for a period spanning over thirty (30) years.
 He is passionate and a strong advocate of Good corporate governance, Leadership and Ethics.`,
     },
@@ -107,7 +111,7 @@ He is passionate and a strong advocate of Good corporate governance, Leadership 
       name: "Solomon Nabiswa Wanyama",
       position: "Board Vice Chairman – Chair Education Committee",
       image: "staffpics/Solomon Nabiswa Wanyama.jpg",
-      bio: `Solomon holds a Bachelors degree in Education from University of Nairobi (UON)
+      bio: `Solomon holds a Bachelors degree in Education from University of Nairobi (UON).
 Currently working with Higher Education Loans Board, he has wide experience in Higher Education financing, Credit Management and Administration spanning over 18 years in the public sector service. He is passionate about training, people empowerment and governance issues.`,
     },
     {
@@ -127,7 +131,9 @@ She is passionate and a strong advocate of effective communication, teamwork, go
       name: "Job Nyagonde",
       position: "Member Education committee",
       image: "staffpics/job.jpeg",
-      bio: "",
+      bio: `CPA Job is a seasoned accountant and finance professional with over 14 years of experience in debt management, compliance, and strategic performance monitoring. He holds a Bachelor of Commerce degree in Finance from KCA University and is a Certified Public Accountant of Kenya (CPA-K), as well as a member of the Institute of Certified Public Accountants of Kenya (ICPAK). He is currently pursuing a Master of Science in Strategic Management at Jomo Kenyatta University of Agriculture and Technology (JKUAT).
+
+Passionate about strategy, innovation, and technology, CPA Job is committed to promoting effective financial management, accountability, and strategic leadership.`,
     },
     {
       name: "Anne Wanjiku Kibugu",
@@ -145,7 +151,8 @@ She is also a Board Member and Secretary of AWAK. Her expertise includes corpora
     },
     {
       name: "Sallo Hukka Wario",
-      position: "Secretary Finance Committee – Member Education Committee",
+      position:
+        "Secretary Finance Committee – Member Education Committee",
       image: "staffpics/Sallo Hukka Wario.jpg",
       bio: `She has a Bachelor of Accounting Degree from the University of Namibia and a part 1 ACCA holder.
 Currently working at HELB in the Debt Management Division, she has wide experience in financial and debt management.
@@ -215,10 +222,6 @@ She is passionate and a strong advocate in financial transferency and accountabi
       bio: `Martin Ochieng is a dedicated finance professional with a Bachelor of Commerce degree in Finance from Taita Taveta University and a CPA II holder. He currently serves as an Assistant Accountant at HELB SACCO, where he has accumulated over three years of hands-on experience in financial reporting, reconciliation, and budgeting. Martin is known for his attention to detail, strong analytical skills, and commitment to maintaining accurate financial records. His goal is to continue advancing in the accounting field while contributing to the financial growth and stability of the organization.`,
     },
   ];
-
-  // Keep these arrays available for future committee sections.
-  void supervisoryCommittee;
-  void management;
 
   // -----------------------
   // Card Renderer
