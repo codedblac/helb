@@ -103,6 +103,14 @@ She is passionate and a strong advocate of effective communication, teamwork, go
       image: "staffpics/Seth.jpg",
       bio: `CPA Seth M. King’ori is a seasoned Accountant with extensive experience in financial management and accounting. He holds a Master of Business Administration - Strategic Management from the University of Nairobi and Bachelor of Commerce - Accounting option from Multimedia University of Kenya. In addition, he is a Certified Public Accountant of Kenya (CPA-K) and a member of Institute of Certified Public Accountant of Kenya in good standing.`
     },
+
+    {
+      name: "Job Nyagonde",
+      position: "Member Education committee",
+      image: "staffpics/job.jpeg",
+    //   bio: `CPA Seth M. King’ori is a seasoned Accountant with extensive experience in financial management and accounting. He holds a Master of Business Administration - Strategic Management from the University of Nairobi and Bachelor of Commerce - Accounting option from Multimedia University of Kenya. In addition, he is a Certified Public Accountant of Kenya (CPA-K) and a member of Institute of Certified Public Accountant of Kenya in good standing.`
+    // },
+    
     {
       name: "Anne Wanjiku Kibugu",
       position: "Board Director – Chairperson Credit Committee",
@@ -111,11 +119,13 @@ She is passionate and a strong advocate of effective communication, teamwork, go
 Currently working with Higher Education Loans Board, she has experience in credit administration, strategic planning, monitoring and evaluation, quality assurance, and institutional collaborations & partnerships spanning over 15 years.`
     },
     {
-      name: "Claude Mwaikwasi",
-      position: "Chairman Finance Committee",
-      image: "staffpics/Claude.jpg",
-      bio: `Claude holds a bachelor of Science in Statistics from University of Nairobi and a masters degree (MBA) in strategic management from the same University. Currently working with Higher Education Loans Board, he has wide experience in Credit Management and Administration spanning over 25 years. He is a strong advocate of accountability, transparency and personal financial management and wellness.`
+      name: "Maureen Mbiti",
+      position: "Board Director",
+      image: "staffpics/maureen.jpeg",
+      bio: `CPA Maureen Mbiti is a Board Director of HELB SACCO Limited with over 12 years of experience in Customer Experience and Finance within the public sector. She currently serves as Customer Experience Executive at HELB and is a Certified Public Accountant (CPA-K), with an MBA in Finance and is pursuing a PhD.
+             She is also a Board Member and Secretary of AWAK. Her expertise includes corporate governance, financial management, leadership, stakeholder engagement, and customer experience. She is passionate about empowering women and youth through mentorship, financial literacy, and leadership development.`
     },
+    
     {
       name: "Sallo Hukka Wario",
       position: "Secretary Finance Committee – Member Education Committee",
