@@ -125,7 +125,7 @@ const Footer = () => {
             <ul className="space-y-1 text-sm">
               <li>
                 <a
-                  href="https://members.helbsacco.co.ke/site/login"
+                  href="https://helbsaccoportal.co.ke/site/login"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-300 hover:text-white transition-colors"
